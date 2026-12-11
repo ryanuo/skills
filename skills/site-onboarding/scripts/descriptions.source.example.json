@@ -1,0 +1,19 @@
+{
+  "zone": "example.com",
+  "note": "域名与描述清单（人工维护）。仓库内仅保留 name/type/comment；记录内容值（content/tags）含隐私或凭证，仅存于本机，不要提交。",
+  "monitor_descriptions": {
+    "example.com": "主站（可在无 A/AAAA/CNAME 记录时补充监控描述）"
+  },
+  "records": [
+    {
+      "name": "api.example.com",
+      "type": "CNAME",
+      "comment": "API 服务（示例描述，按域名与托管平台推断）"
+    },
+    {
+      "name": "example.com",
+      "type": "MX",
+      "comment": "邮件转发（仅记录 comment，不写内容值）"
+    }
+  ]
+}

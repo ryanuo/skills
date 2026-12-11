@@ -13,6 +13,7 @@
 | [qt-qml-component](./skills/qt-qml-component) | QML 组件开发规则（尺寸/焦点/委托/主题令牌/性能） | [README.md](./skills/qt-qml-component/README.md) |
 | [qt-widgets-control](./skills/qt-widgets-control) | Widgets 自绘控件规则（paintEvent/高 DPI/命中/QSS 边界） | [README.md](./skills/qt-widgets-control/README.md) |
 | [qt-component-review](./skills/qt-component-review) | Qt 组件代码评审（确定性 lint + 语义分析 + 置信度报告） | [README.md](./skills/qt-component-review/README.md) |
+| [site-onboarding](./skills/site-onboarding) | 新站点上线登记（DNS → Vercel → 监控 → 作品集，含 og:image 前置检查） | [README.md](./skills/site-onboarding/README.md) |
 
 ## 目录结构
 
